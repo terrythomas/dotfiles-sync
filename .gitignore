@@ -1,0 +1,12 @@
+.env
+.env.*
+*.log
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+node_modules/
